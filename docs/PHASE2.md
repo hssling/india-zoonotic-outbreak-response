@@ -13,13 +13,23 @@ Protocol v0.1.0 is frozen at DOI 10.5281/zenodo.25245783. Implementation is on t
 - Built the blinded author-check workbook with 60 readable first reports, sampled 30 from the exact-agreement stratum and 30 from the disagreement/failed-read stratum (seed 13013). The workbook contains cleared report text and blank fields only. Its ID crosswalk and inclusion probabilities are stored separately in ignored local files.
 - Created two pre-outcome figures for guidance expectations and cohort eligibility. They contain no action outcome estimates.
 
-## Current author hold
+## Author check and reliability screen
 
-The next step is the author's blind coding of the 60 reports in `data_local/hold2.xlsx`, using `docs/CODING_MANUAL.md`. Do not add machine labels, expectations, disease listing status, or IDs to the returned workbook. Keep the filled workbook separate until it is locked for comparison.
+- The returned 60-row workbook was validated against the issued tokens/text and locked locally as `data_local/hold2_return_locked.xlsx` (SHA-256 `c4b2cf3300acdf642270652d89727d8be7c53b6f241d9427298051f5b2b188d1`). All 540 domain/trigger/action cells were completed with valid values; no formulas or external links were present.
+- Author weighted accuracy passed 0.90 for notification (1.000), participation (0.993), enquiry (0.932), and generic human action (0.942). Signal failed (0.659). Control, joint follow-up, animal-death, and bite-event checks lacked both author classes and cannot enter their registered models. Author labels replace automated values for checked fields.
+- Accordingly, fit only the reliability-passing routine domains notification, participation, and enquiry. Do not fit Q3 signal/action, its human-action negative control, or conditional trigger-dependent cells. These are unavailable under the frozen screen, not null results.
 
-## Analysis and manuscript status
+## Analyses completed
 
-No outcome analysis or inferential model has been run. After the author workbook is returned, apply the registered reliability rules, then run the prespecified Bayesian analyses and complete the results, discussion, and manuscript assets. The existing manuscript contains only the cohort/guidance results and clearly marked outcome placeholders. Funding and competing-interest statements still require author confirmation before journal submission.
+- Q1 equal-report documentation fraction: 4.10% (95% within-disease bootstrap interval 2.97%–5.29%; 748 reports). The pooled cell fraction was 3.60%; the equal-disease mean was 6.85%. Of 1,863 applicable cells, 1,805 were scored, 58 unclear/missing, 65 documented, and 1,740 not documented. Thirty-two routine-expectation reports had no scored applicable cells and are excluded from the equal-report estimand.
+- Prespecified sensitivities include reliability-passing domains only (4.86%), reconciled reports (3.40%), no 2026 (4.01%), plans included (4.70%), and unclear cells assigned low/high (3.82%/8.62%). Full rows are in `outputs/q1_sensitivities.csv` and manuscript Table 4.
+- Multilevel base-prior standardized estimates: enquiry 9.6% (95% CrI 6.3%–13.4%), notification 5.3% (3.6%–7.2%), participation 2.7% (1.6%–3.9%). Doubled-prior estimates are 9.8% (6.6%–13.3%), 5.2% (3.6%–7.1%), and 2.6% (1.6%–3.7%), respectively. All four registered model fits passed convergence checks (max R-hat <=1.01; bulk/tail ESS >=400; zero divergences).
+- Item-response score and domain-total predictive checks passed, but two of three residual domain associations fell just outside 95% predictive intervals. Under the registered poor-fit rule, latent scale and item-difficulty estimates are withheld; domain estimates are shown alone. Details are in `outputs/irt_residual_checks.json` and manuscript Table 9.
+- The Study 12 listing comparison is descriptive only: eight diseases listed on both sides, three human-only, two animal-only, one neither. It does not define expected actions or enter models.
+
+## Manuscript assets and remaining author items
+
+The working manuscript and aggregate assets are in `../../manuscripts/13_zoonotic_outbreak_response/`: Tables 1–9, Supplementary Table S1 (expectations without source quotations), Figures 1–5, and `ASSET_INDEX.md`. Tables and figures contain disease-level/aggregate results only. No report-level outcome data, raw notes, evidence spans, or author crosswalks are released. The manuscript includes the protocol deviations and limitations. Funding and competing-interest statements remain for author confirmation before journal submission; no journal submission or new DOI has been made.
 
 ## Deviations and privacy
 
