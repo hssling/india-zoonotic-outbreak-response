@@ -1,6 +1,6 @@
 # Study 13. Animal-side response recorded in India's zoonotic outbreak reports, 2017-2026
 
-**Pre-registration draft, 15 December 2026. Author hold 1 completed. No protocol DOI has been issued.**
+**Protocol v0.1.0, frozen and registered 15 December 2026.**
 
 Siddalingaiah H S (single author), ORCID 0000-0002-4771-8285.
 
@@ -321,3 +321,4 @@ estimate a listing effect from repeated outbreaks of the same few diseases.
   estimates. The synthetic checks in `outputs/synthetic_checks.json` use different seeds and contain no study fits.
 - Phase 2 must verify a published version DOI and the release archive before processing real text. Record changes
   in `docs/DEVIATIONS.md`. The first review does not replace the independent blind author check.
+

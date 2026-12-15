@@ -1,0 +1,12 @@
+{
+  "title": "What animal-side response is recorded in India's zoonotic outbreak reports, 2017-2026? Protocol and code",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "publication_date": "2026-12-15",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [{"name": "Siddalingaiah, H S", "affiliation": "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India", "orcid": "0000-0002-4771-8285"}],
+  "keywords": ["One Health", "zoonotic outbreaks", "outbreak response", "IDSP", "India"],
+  "description": "<p>Protocol and code for a public document study of animal-side actions expected under disease-specific Indian and WHO guidance and recorded in NCDC weekly outbreak reports, 2017-2026. Study 36 parsing outputs and label-only eligibility checks were completed before registration. No outbreak outcome fields have been coded.</p><p>This release contains protocol, source and decision registers, synthetic checks, and analysis code. It excludes source reports, local extracts, author review workbooks, note text, evidence spans, and unit-level data. Code under MIT licence.</p>",
+  "related_identifiers": [{"identifier": "https://github.com/hssling/india-zoonotic-outbreak-response/tree/v0.1.0", "relation": "isSupplementTo", "resource_type": "software", "scheme": "url"}]
+}

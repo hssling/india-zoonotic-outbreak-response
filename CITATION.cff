@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this code, its outputs or its analysis plan, please cite it as below."
+message: "If you use this code, its outputs or analysis plan, please cite this version."
 title: "What animal-side response is recorded in India's zoonotic outbreak reports, 2017-2026?"
 type: software
-version: "0.0.0"
+version: "0.1.0"
+date-released: "2026-12-15"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
