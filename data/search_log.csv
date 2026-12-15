@@ -1,0 +1,21 @@
+topic,national_or_file,WHO_or_URL,result,interpretation,date
+Anthrax,"Z25 pp62-69, ID20 p181",WAN,Reviewed,The manual supports collaboration. Distinguish prevention in livestock from a response to a human report.,2026-12-15
+Avian influenza,"AI21, AI24, OH23 p28",WAI,Reviewed,Animal outbreak guidance has its own trigger. A human label alone cannot establish an affected flock.,2026-12-15
+Brucellosis,"Z25 pp116-122, ID20 pp180-181",WBR,Reviewed,Animal programme activities do not automatically follow every reported human cluster. WHO book retrieval failed.,2026-12-15
+CCHF,"CCHF25 pp3-4,9, ID20 p105",WCC,Reviewed,Consultation on animal measures is an option. No general animal control obligation inferred.,2026-12-15
+Japanese encephalitis,"JE06 p17, JE14 pp26-27,96",WJE,Reviewed,An explicit host assessment appears in the investigation steps and the report form.,2026-12-15
+Kyasanur Forest disease,"KFD pp5-6, OH23 pp29,78-80",WHO India joint guidance OH23,Reviewed,An undated alert cannot set an earlier start. Box 27 supplies examples.,2026-12-15
+Leptospirosis,"LEP15 pp12-13, LEP26 pp1-2, OH23 pp78-79",WLP,Reviewed,Seasonal prevention and illustrative joint strategies do not establish a universal incident response. WHO handbook retrieval failed.,2026-12-15
+Lyme disease,Z25 pp173-178,WLY,Reviewed,Isolated reports in India. No separate national outbreak response instruction located.,2026-12-15
+Mpox,"MP22 pp4-5,13, MP24","WMP, MPCIF p11, MPOP p11",Reviewed,An exposure history in a human case form does not document an animal-side enquiry.,2026-12-15
+Nipah virus disease,"Z25 pp192-195, NIP26 p5",WNI,Reviewed,Explicit alert in January 2026. Do not backdate it.,2026-12-15
+Rabies,"NAP21 pp80-81,88-90, ID20 p181",WRA,Reviewed,Joint participation is distinct from tracing the source animal under an event-specific trigger.,2026-12-15
+Scrub typhus,"SCR24 p8, ID20 pp105,180-181",WHO India joint guidance OH23,Reviewed,Environmental management alone cannot satisfy an animal action.,2026-12-15
+Trichinellosis,"Z25 contents pp9-10, ID20 pp180-181",TRI p1,Reviewed,WHO supports the zoonotic classification. No distinct national response instruction found.,2026-12-15
+West Nile fever,Z25 pp99-103,WWN,Reviewed,Background surveillance is different from an action triggered by a particular human report.,2026-12-15
+Source retrieval,annual.pdf,https://static.investindia.gov.in/s3fs-public/2024-10/annual_report_2023-24_ministry_of_health_family_welfare.pdf,403,No use as action evidence,2026-12-15
+Source retrieval,prior.pdf,https://ncdc.mohfw.gov.in/wp-content/uploads/2024/02/Zoonotic-Diseases-of-Public-Health-Importance.pdf,404,No use as action evidence,2026-12-15
+Source retrieval,who_anthrax.pdf,https://iris.who.int/bitstream/handle/10665/382355/B09539-eng.pdf?sequence=1,403,No use as action evidence,2026-12-15
+Source retrieval,who_anthrax_book.pdf,https://iris.who.int/bitstream/handle/10665/97503/9789241547536_eng.pdf,403,No use as action evidence,2026-12-15
+Source retrieval,who_bruc_book.pdf,https://iris.who.int/bitstream/handle/10665/43597/WHO_CDS_EPR_2006.7_eng.pdf,403,No use as action evidence,2026-12-15
+Source retrieval,who_lepto.pdf,https://iris.who.int/bitstream/handle/10665/42667/WHO_CDS_CSR_EPH_2002.23.pdf?sequence=1,403,No use as action evidence,2026-12-15
