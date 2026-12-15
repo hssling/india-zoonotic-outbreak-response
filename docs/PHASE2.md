@@ -1,19 +1,26 @@
-# Phase 2 working record, 15 December 2026
+# Phase 2 working record, 16 December 2026
 
-Protocol v0.1.0 is frozen at DOI 10.5281/zenodo.25245783. Subsequent implementation is kept on the GitHub main branch and does not alter the tagged protocol.
+Protocol v0.1.0 is frozen at DOI 10.5281/zenodo.25245783. Implementation is on the GitHub main branch and does not modify the tagged protocol.
 
-## Completed after release verification
+## Completed
 
-- Matched the public Zenodo record to GitHub tag v0.1.0. The archive contains 99,061 bytes and its MD5 matches the Zenodo file checksum.
-- Read only the three columns needed to align the two registered Study 36 note extracts after the DOI was verified. Both Parquets matched their registered SHA-256 values.
-- Applied the frozen rule coder to each eligible first report. There are 958 records, 8,622 fields, and one unreadable first note. Output, unit IDs, and evidence spans remain in ignored data_local/rule_first_reports.csv.
-- Created the first manuscript draft and two pre-outcome figures. They summarize approved guidance and label-only eligibility. Neither reports coded action outcomes.
+- Verified GitHub tag v0.1.0 against the Zenodo archive (99,061 bytes; matching MD5).
+- Verified the Study 36 v1.1.0 Parquet SHA-256 values before importing the registered note fields.
+- Applied the frozen rule coder to 958 eligible first reports (8,622 domain fields). One first report has no readable text; it is excluded from the readable coding frame.
+- Completed the independent Claude Haiku 5.5 read. Of 957 readable first reports, 955 have valid initial AI output and two remain failed after the registered read/recovery workflow. The exact-agreement stratum contains 186 reports; the disagreement/failed-read stratum contains 771.
+- Completed fresh label-blind adjudication on the disagreement/failed-read stratum. There are valid adjudication reads for 761 reports and ten unresolved reads. The pre-check frame has 8,613 readable-report-by-domain cells, including 91 cells coded missing.
+- Read the ten later appearances for the prespecified same-disease sensitivity: nine structured outputs succeeded and one failed. These remain local.
+- Built the blinded author-check workbook with 60 readable first reports, sampled 30 from the exact-agreement stratum and 30 from the disagreement/failed-read stratum (seed 13013). The workbook contains cleared report text and blank fields only. Its ID crosswalk and inclusion probabilities are stored separately in ignored local files.
+- Created two pre-outcome figures for guidance expectations and cohort eligibility. They contain no action outcome estimates.
 
-## Pending gates
+## Current author hold
 
-- The external OpenAI API credential returned HTTP 401. The authenticated Codex CLI can execute isolated prompts, but its model route does not expose a fixed model build and its tools cannot be disabled through the available interface. It does not meet the frozen reader setup. No real note was sent to an AI reader.
-- The automatic redaction function is not a complete name and address scrubber. No independent local redaction review has been completed. Do not transmit note text until a reader with the registered isolation settings and a cleared text workflow is available.
-- Do not analyse outcome labels until the AI pass, disagreement adjudication, and blinded author check are completed and the reliability rules are applied.
-- Record the exact model and generation settings, input and output hashes, failures, and time in the local reading ledger. Keep all note text and row-level results ignored by Git.
+The next step is the author's blind coding of the 60 reports in `data_local/hold2.xlsx`, using `docs/CODING_MANUAL.md`. Do not add machine labels, expectations, disease listing status, or IDs to the returned workbook. Keep the filled workbook separate until it is locked for comparison.
 
-The manuscript is in the portfolio at manuscripts/13_zoonotic_outbreak_response/draft.md. Its outcome sections are placeholders. Funding and competing-interest declarations need author confirmation before journal submission.
+## Analysis and manuscript status
+
+No outcome analysis or inferential model has been run. After the author workbook is returned, apply the registered reliability rules, then run the prespecified Bayesian analyses and complete the results, discussion, and manuscript assets. The existing manuscript contains only the cohort/guidance results and clearly marked outcome placeholders. Funding and competing-interest statements still require author confirmation before journal submission.
+
+## Deviations and privacy
+
+See `docs/DEVIATIONS.md` for the record of implementation deviations, including the missed pre-transmission redaction inspection and retry handling. Row-level text, coding, evidence spans, crosswalks, and reader outputs remain in ignored `data_local/` files and are not to be committed or released.
