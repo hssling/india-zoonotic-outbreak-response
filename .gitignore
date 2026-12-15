@@ -1,25 +1,13 @@
-# Survey microdata and unit-level extracts are never committed (DHS terms of use).
-data_raw/
+# Raw sources, unit data, review copies and local dependencies
 data_local/
-*.dta
-*.DTA
-*.sav
-*.sas7bdat
-*.zip
+data_raw/
 *.parquet
-
-# Manuscript and submission files live in the authors' private repository, not here.
-manuscript/
-submission/
-*.docx
 *.pdf
-
+*.xlsx
+*.docx
+*.zip
+*.png
+node_modules/
 __pycache__/
 .pytest_cache/
 .venv/
-data_raw/
-*.pdf
-*.xlsx
-node_modules/
-.pytest_cache/
-*.png
