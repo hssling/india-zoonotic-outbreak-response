@@ -61,3 +61,15 @@ measurement accuracy.
 - Before release, confirm the reader identifier and settings to record, review the archive again and obtain
   explicit publishing authority. Registration checks are a separate task. Verify the published version DOI
   and release bytes before either reader sees a real note. Author hold 2 remains pending.
+
+
+## Post registration update, 15 December 2026
+
+Protocol v0.1.0 was published at https://doi.org/10.5281/zenodo.25245783. The public version record reports
+10.5281/zenodo.25245783 and archive MD5 d41f2f4a3c7e3bb3ccafba6ef1b94022, matching the locally built tagged
+archive. The concept DOI is 10.5281/zenodo.25245782. GitHub repository and release v0.1.0 are public.
+The outcomes workflow is now in Phase 2. A first report rule pass was run locally for all 958 eligible reports
+using the two hash verified study 36 extracts. It produced 8,622 field rows and identified one empty note.
+The rows and evidence offsets stay under ignored data_local/. No independent AI pass, author check or inferential
+analysis is yet represented by that pass. The draft manuscript and figures describe eligibility and guidance
+only. Outcome result sections remain placeholders pending independent coding and hold 2.

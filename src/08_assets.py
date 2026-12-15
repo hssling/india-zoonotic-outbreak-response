@@ -43,8 +43,8 @@ if __name__=='__main__':
         ax.text(xs[i],.55,f'{v}\n{label}',ha='center',va='center',fontsize=10,
                 bbox={'boxstyle':'round,pad=.75','facecolor':'#e8f2f5' if i<2 else '#d7eee9','edgecolor':'#1b5360'})
         if i==0:
-            ax.annotate('',xy=(xs[1]-.09,.55),xytext=(xs[0]+.1,.55),arrowprops={'arrowstyle':'->','lw':1.4})
-            ax.annotate('',xy=(xs[2]-.1,.55),xytext=(xs[0]+.1,.55),arrowprops={'arrowstyle':'->','lw':1.4})
+            ax.annotate('',xy=(xs[1]-.1,.62),xytext=(xs[0]+.1,.62),arrowprops={'arrowstyle':'->','lw':1.4})
+            ax.annotate('',xy=(xs[2]-.1,.43),xytext=(xs[0]+.1,.43),arrowprops={'arrowstyle':'->','lw':1.4})
     ax.text(.5,.12,'Label and guidance eligibility only. No outbreak outcome fields included.',ha='center',fontsize=9)
     fig.savefig(OUT/'figure2_cohort.png',dpi=240)
     plt.close(fig)
