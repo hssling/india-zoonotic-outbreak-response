@@ -2,7 +2,6 @@
 import hashlib
 import itertools
 import json
-from functools import lru_cache
 from pathlib import Path
 import openpyxl
 import pandas as pd
@@ -23,7 +22,6 @@ def verify_hashes(root, expected):
         require(digest(root/name)==value,'Changed file: '+name)
 
 
-@lru_cache(maxsize=1)
 def original():
     path=ROOT/'data_local/review-export.xlsx'
     require(digest(path)==EXPORT,'Blank export changed')

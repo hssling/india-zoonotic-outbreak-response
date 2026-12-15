@@ -1,21 +1,23 @@
 # Study 13. Animal-side response recorded in India's zoonotic outbreak reports, 2017-2026
 
-**Protocol draft for author hold 1, 15 December 2026. No protocol DOI has been issued.**
+**Pre-registration draft, 15 December 2026. Author hold 1 completed. No protocol DOI has been issued.**
 
 Siddalingaiah H S (single author), ORCID 0000-0002-4771-8285.
 
-This working protocol carries forward sections 1-8 of the design approved at portfolio commit 48c3f1d.
-The decisions in [the review batch](HOLD1.md) are still proposed. The label and guidance tables are
-`data/disease_dictionary.csv` and `data/expected_actions.csv`. See `data/sources.csv`, `data/search_log.csv`,
-`data/input_manifest.csv`, `outputs/week_audit.csv`, `outputs/flow.csv` and `outputs/opportunities.csv`.
-These tables were prepared without reading the note field. The proposed thresholds below have not been
-tested against outcomes. No author coding check has occurred.
+This protocol incorporates the approved design (portfolio commit 48c3f1d) and all eight [hold 1 decisions](HOLD1.md).
+The author accepted the dictionary and expectation table without amendments. The immutable versions are the
+Git blobs in `data/approval_manifest.json`. See `data/disease_dictionary.csv`, `data/expected_actions.csv`,
+`data/sources.csv`, `data/search_log.csv` and `data/input_manifest.csv`. The document inventory and the
+opportunity counts below were known before registration. The archive had previously been used in study 36.
+Feasibility reading suggested about 700 notes and showed that some described animal-side actions. No real-note
+reader, word count, outcome analysis or author coding check was run in this phase.
 
-The next pre-registration steps, after the author ruling, are to version the approved tables, check co-assessment,
-lock the coding manual, prompt, structured outputs, seeds and software, and test the full workflow on synthetic
-examples. The Bayesian implementation will use NumPyro 0.19.0 and JAX 0.8.1 on CPU under Python 3.14.
-The sampler configuration and synthetic checks must be documented before registration. This draft does not
-authorise running either reader on real notes.
+The label-only screen gives 958 eligible first reports across 14 diseases. Of these, 780 have at least one
+routine expectation and 178 have no established expectation. None have conditional expectations alone.
+Among the 780, 277 have only one routine domain. Joint follow-up stays in the first-report analysis for the
+386 reports covered by that expectation, even though the report may precede the review. This is a measure of
+documentation at that point in time. See `outputs/domain_overlap.csv` for pairwise opportunities. Conditional
+counts are upper bounds until trigger coding. Check the actual graph again after the second author hold.
 
 ## 1. Intent and why
 
@@ -236,7 +238,9 @@ is selective. The effect of S on A is not identified. Estimate the **documentati
 ### Q4. Listing comparison
 
 Use study 12, `code/india-zoonoses-reporting-harmonisation`, [v1.0.0](https://doi.org/10.5281/zenodo.24996850),
-tag commit `3aa38d7bfe400773bea229d4ec752b52be6aaf57`. Join the frozen disease dictionary to
+tag commit `3aa38d7bfe400773bea229d4ec752b52be6aaf57`. For Q4 only, derive a separate key from each canonical name.
+Expand CCHF to Crimean Congo haemorrhagic fever, lowercase and replace spaces with underscores.
+Use the specific Lyme disease key. Leave the approved dictionary unchanged. Join these keys to
 `outputs/full/p1_crosswalk.csv` by `disease_id` after Q1 is fixed. Require `in_scope = yes`. Human listing is
 `on_idsp_p` or `on_idsp_l`, animal listing is `on_animal_schedule`. Reproduce `outputs/full/p2_coverage.json`
 before subsetting (9 both, 17 human only, 31 animal only, 33 neither). Keep unmatched and ambiguous mappings
@@ -283,3 +287,37 @@ estimate a listing effect from repeated outbreaks of the same few diseases.
   including the signal and negative control. A reserved DOI alone does not release the coding step.
 - Then run both passes, adjudicate, complete hold 2, lock the data and analyse. Log every departure as DEV-n
   with date, reason, results already seen, affected files and effect on interpretation. Preserve the frozen version.
+
+## 9. Prespecified implementation
+
+- Use the inclusive reporting intervals and source precedence in the approved table. The national joint
+  investigation provision applies to all eligible diseases from 2021. The September 2021 and October 2023
+  launch weeks remain uncertain for newly introduced expectations. Later guidance never supplies an earlier
+  duty. Treat the joint NCDC and WHO India guidance as national. All currently expected rows are national,
+  so the national-only sensitivity can reproduce the main result. Use verified label mappings independently
+  of any response text. Exclude unresolved forms. Insufficient evidence never supplies a negative observation.
+- Use `docs/CODING_MANUAL.md`, `docs/reader_prompt.txt` and `data/reader_schema.json` in independent, isolated
+  reader contexts. The same instructions apply to blind adjudication. Use the locally available independent AI
+  reader with tools and history disabled and record its exact model version and generation settings before
+  selecting or sending any notes. Do not choose a reader on observed accuracy. Retain the model identity
+  across both AI roles and log any unavoidable change. No real-note workflow is enabled by this draft.
+- In the analysis layer only, map animal_death to the conditional control rows and bite_event to the conditional
+  enquiry rows. Require independently supported presence. Explicit absence makes a trigger false. A missing,
+  unclear or unknown trigger cannot create an opportunity. For Q3 retain only routine cells, disease-domain
+  overlap, observed human controls and eligible signal contrasts. Use the same first reports in both models.
+  Standardise log word count and case count across unique retained IDs. Indicators use 0 and 1. Give IDs equal
+  weight when averaging predicted probability differences. If either outcome has no variation, suppress that
+  contrast. Do not attribute reporting associations to a causal response.
+- Use NumPy PCG64 seed 13013 for the author draw and 13031 for the within-disease ID bootstrap. Use seed 13032
+  for validation intervals resampled within agreement strata. Apply the reliability screen before any models.
+  A check without both author classes is insufficient even with perfect observed agreement.
+- In Python 3.14 use NumPyro 0.19.0 and JAX 0.8.1 on CPU. Use four sequential NUTS chains with 1,000 warm-up
+  and 1,500 retained iterations per chain, target acceptance 0.93. If diagnostics fail, retry with 1,800 warm-up,
+  3,000 retained and target 0.98. Parameterise random effects as standard-normal deviations times group scales.
+  Use a fixed unit latent scale for item response even when doubling the prior widths. Seeds for the study fits
+  start at 13100 in model, component, contrast and prior order, saved with each run. Use only eligible binary
+  cells. Connect varying domains with at least two shared outbreaks. Fit each connected scale separately.
+  Compare the observed score distribution and domain totals with predictive replications. Suppress unsupported
+  estimates. The synthetic checks in `outputs/synthetic_checks.json` use different seeds and contain no study fits.
+- Phase 2 must verify a published version DOI and the release archive before processing real text. Record changes
+  in `docs/DEVIATIONS.md`. The first review does not replace the independent blind author check.

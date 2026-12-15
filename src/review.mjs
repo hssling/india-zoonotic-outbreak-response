@@ -2,6 +2,11 @@ import fs from 'node:fs/promises';
 import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
 import {execFileSync} from 'node:child_process';
 const dir='data_local/';
+for (const name of ['hold1.xlsx','hold1_return.xlsx','review-export.xlsx']) {
+  try { await fs.lstat(dir+name); }
+  catch (err) { if (err.code==='ENOENT') continue; throw err; }
+  throw new Error('Preserving existing review file '+name);
+}
 const data=JSON.parse(await fs.readFile(dir+'review.json','utf8'));
 const wb=Workbook.create();
 const letter=n=>String.fromCharCode(65+n);
@@ -86,5 +91,10 @@ for(const {name,last} of specs){
 }
 await fs.writeFile(dir+'layout.json',JSON.stringify(specs));
 const out=await SpreadsheetFile.exportXlsx(wb);
-await out.save(dir+'review-export.xlsx');
+const staging=await fs.mkdtemp(dir+'blank-');
+const temp=staging+'/review-export.xlsx';
+await out.save(temp);
+await fs.copyFile(temp,dir+'review-export.xlsx',fs.constants.COPYFILE_EXCL);
+await fs.unlink(temp);
+await fs.rmdir(staging);
 execFileSync('C:/Python314/python.exe',['src/finish_review.py'],{stdio:'inherit'});
