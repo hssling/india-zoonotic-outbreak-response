@@ -1,0 +1,26 @@
+decision,canonical,ids
+exclude,,14425
+exposure,,22
+include,Anthrax,46
+include,Avian influenza,1
+include,Brucellosis,10
+include,CCHF,46
+include,Japanese encephalitis,243
+include,Kyasanur Forest disease,28
+include,Leptospirosis,165
+include,Lyme disease,1
+include,Mpox,46
+include,Nipah virus disease,12
+include,Rabies,163
+include,Scrub typhus,157
+include,Trichinellosis,1
+include,West Nile fever,39
+mixed,,173
+unresolved,,10
+unresolved,CCHF fragment,1
+unresolved,Chandipura,23
+unresolved,Hepatitis E,79
+unresolved,Leishmaniasis,23
+unresolved,Melioidosis,9
+unresolved,Salmonellosis,5
+unresolved,Trypanosomiasis,1

@@ -1,0 +1,481 @@
+label_id,name,appearances,canonical,decision,suspected,reason,source
+L001,Acute Diarrheal Disease,3214,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L002,Food Poisoning,1900,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L003,Chickenpox,1442,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L004,Dengue,1310,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L005,Measles,995,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L006,Hepatitis A,779,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L007,Acute Diarrhoeal Disease,477,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L008,Mumps,440,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L009,Cholera,405,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L010,Suspected Food Poisoning,394,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L011,Chikungunya,392,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L012,Malaria,326,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L013,Fever,268,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L014,Fever with Rash,247,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L015,Japanese Encephalitis,238,Japanese encephalitis,include,0,Named disease with a documented animal route relevant to India.,JE14 p8
+L016,Leptospirosis,153,Leptospirosis,include,0,Named disease with a documented animal route relevant to India.,LEP15 p12
+L017,Scrub Typhus,143,Scrub typhus,include,0,National zoonosis classification and rodent-associated ecology. Review indirect linkage.,"Z25 pp12,223 and OH23 p35"
+L018,Suspected Measles,133,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L019,Human Rabies,127,Rabies,include,0,Named disease with a documented animal route relevant to India.,Z25 p206
+L020,Measles?,109,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L021,Acute Gastroenteritis,104,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L022,Acute Diarrheal Diseases,103,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L023,Jaundice,99,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L024,Typhoid,98,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L025,Suspected Typhoid,80,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L026,Diphtheria,77,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L027,Hepatitis E,65,Hepatitis E,unresolved,0,No genotype or evidence of the zoonotic form in the label.,HEV Transmission
+L028,Zika Virus,45,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp107-108
+L029,Acute Gastroenteriti s,44,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L030,Viral Hepatitis A,42,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L031,Shigellosis,42,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L032,Acute Gastroenterit is,37,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L033,Mushroom Poisoning,34,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L034,West Nile Fever,34,West Nile fever,include,0,Named disease with a documented animal route relevant to India.,Z25 pp99-100
+L035,Food Borne Illness,33,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L036,Fever with rash,33,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L037,Rabies,31,Rabies,include,0,Named disease with a documented animal route relevant to India.,Z25 p206
+L038,Food poisoning,31,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L039,Acute Gastroenteri tis,29,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L040,Acute Encephalitic Syndrome,27,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L041,Hepatitis A & E,27,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L042,Acute Encephalitis Syndrome,26,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L043,Rubella,26,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L044,Mpox,25,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L045,Kyasanur Forest Disease,25,Kyasanur Forest disease,include,0,Named disease with a documented animal route relevant to India.,Z25 pp93-96
+L046,Viral Hepatitis,23,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L047,Anthrax,22,Anthrax,include,0,Named disease with a documented animal route relevant to India.,Z25 p62
+L048,Dengue & Chikungunya,19,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L049,Chickenpo x,19,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L050,CCHF,18,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L051,Mumps?,18,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L052,Chikunguny a,18,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L053,Dengue?,17,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L054,Suspected Dengue,17,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L055,Suspected Anthrax,16,Anthrax,include,1,Named disease with a documented animal route relevant to India.,Z25 p62
+L056,Acute Gastroente ritis,16,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L057,Viral Hepatitis?,16,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L058,Dysentery,15,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L059,Viral Hepatitis E,15,Hepatitis E,unresolved,0,No genotype or evidence of the zoonotic form in the label.,HEV Transmission
+L060,Viral Fever,15,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L061,Suspected Mumps,15,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L062,Chandipura Virus,14,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L063,Animal Bite - Dog Bite,14,,exposure,0,Exposure without a named zoonosis.,"Study 13 design, sec. 3"
+L064,Fever of Unknown Origin,14,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L065,Measles & Rubella,14,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L066,Hepatitis-A,13,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L067,Enteric Fever,12,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L068,Acute Gastroenter itis,12,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L069,Dengue and Chikungunya,12,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L070,Fever of unknown origin,12,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L071,Suspected Diphtheria,10,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L072,Measles??,10,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L073,Pyrexia of Unknown Origin,10,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L074,Paratyphoid,9,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L075,Brucellosis,9,Brucellosis,include,0,Named disease with a documented animal route relevant to India.,Z25 p116
+L076,Suspected Chickenpox,9,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L077,Monkey Pox,8,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L078,Nipah Virus,8,Nipah virus disease,include,0,Named disease with a documented animal route relevant to India.,Z25 p192
+L079,Melioidosis,8,Melioidosis,unresolved,0,Environmental infection possible. No specific animal link in label.,Z25 pp179-182
+L080,Acute Febrile Illness,8,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L081,Crimean Congo Hemorrhagic Fever,8,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L082,AES/JE,8,,unresolved,0,Syndrome or JE. A single diagnosis cannot be assigned.,"Study 13 design, sec. 3"
+L083,Chikungunya & Dengue,8,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L084,Dysentry,8,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L085,Mpox (Clade I),7,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L086,Falciparum Malaria,7,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L087,Acute Hepatitis A,7,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L088,Suspected Enteric Fever,7,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L089,Pertussis,7,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L090,Chicken Pox,7,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L091,Crimean- Congo Hemorrhagic Fever,7,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L092,Leptospirosi s,6,Leptospirosis,include,0,Named disease with a documented animal route relevant to India.,LEP15 p12
+L093,Acute Gastro Enteritis,6,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L094,Influenza B,6,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L095,Dengue Fever,6,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L096,Chikungunya?,6,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L097,Suspected Pertussis,6,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L098,Scrub typhus,5,Scrub typhus,include,0,National zoonosis classification and rodent-associated ecology. Review indirect linkage.,"Z25 pp12,223 and OH23 p35"
+L099,Cholera?,5,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L100,Hepatitis B,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L101,Shigella,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L102,Diarrhea,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L103,Suspected Viral Hepatitis,5,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L104,Food Poisioning,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L105,Vivax Malaria,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L106,Kala Azar,5,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L107,Suspected Chikungunya,5,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L108,Dog Bite,5,,exposure,0,Exposure without a named zoonosis.,"Study 13 design, sec. 3"
+L109,Zika Virus Disease,5,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp107-108
+L110,Acute Diarrheal Disease (Shigella),5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L111,West Nile,5,West Nile fever,include,0,Named disease with a documented animal route relevant to India.,Z25 pp99-100
+L112,Fever with Rashes,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L113,Acute Flaccid Paralysis,5,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L114,Crimean Congo Haemorrhagic Fever,4,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L115,Acute Hepatitis,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L116,Food Poisoning (Mushroom Poisoning),4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L117,Hepatitis A&E,4,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L118,Acute Respiratory Illness,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L119,Meningococcal Meningitis,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L120,Others,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L121,Acute Encephalitis Syndrome (AES),4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L122,Fever With Rash,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L123,Hand Foot and Mouth Disease,4,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L124,Suspected Scrub Typhus,4,Scrub typhus,include,1,National zoonosis classification and rodent-associated ecology. Review indirect linkage.,"Z25 pp12,223 and OH23 p35"
+L125,Malaria?,4,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L126,Suspected Human Rabies,3,Rabies,include,1,Named disease with a documented animal route relevant to India.,Z25 p206
+L127,Measles and Rubella,3,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L128,Suspected Dengue Fever,3,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L129,Provisional Chickenpox,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L130,Cutaneous Anthrax,3,Anthrax,include,0,Named disease with a documented animal route relevant to India.,Z25 p62
+L131,Suspecte d Food Poisoning,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L132,Bacillary Dysentery,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L133,Chickenp ox,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L134,Suspected Mushroom Poisoning,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L135,Suspected Japanese Encephalitis,3,Japanese encephalitis,include,1,Named disease with a documented animal route relevant to India.,JE14 p8
+L136,Acute Diarrheal Disease (Norovirus),3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L137,Filariasis,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L138,Chicken pox,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L139,Acute Diarrheal disease,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L140,Chickenpox Suspected,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L141,Suspected Cutaneous Anthrax,3,Anthrax,include,1,Named disease with a documented animal route relevant to India.,Z25 p62
+L142,Leptospiro sis,3,Leptospirosis,include,0,Named disease with a documented animal route relevant to India.,LEP15 p12
+L143,Suspected Typhoid Fever,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L144,Suspected Hepatitis,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L145,Malaria (P.vivax),3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L146,Scrub typhus?,3,Scrub typhus,include,1,National zoonosis classification and rodent-associated ecology. Review indirect linkage.,"Z25 pp12,223 and OH23 p35"
+L147,Chikungunya and Dengue,3,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L148,Mpox (Clade II),3,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L149,Crimean- Congo Haemorrhagi c Fever,3,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L150,Seasonal Influenza,3,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L151,Jatropha Poisoning,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L152,COVID-19,3,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L153,Hand Foot Mouth Disease,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L154,Chikungunya ?,3,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L155,Crimean Congo Haemorrhagic Fever (CCHF),3,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L156,Suspected Hepatitis A,3,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L157,Visceral Leishmaniasis,3,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L158,AES,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L159,JE,3,Japanese encephalitis,include,0,Named disease with a documented animal route relevant to India.,JE14 p8
+L160,Influenza A H3N2,3,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L161,Chandipura Viral Encephalitis,3,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L162,Cutaneous Leishmaniasis,3,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L163,Adeno Virus,3,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L164,Mushroom poisoning,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L165,Dengue & Leptospirosis,2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L166,Malaria (PF),2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L167,Influenza-B,2,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L168,Acute Encephalitic Syndrome (Chandipura Virus),2,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L169,Acute Hepatitis-A,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L170,Only Fever < 7 days,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L171,Meningitis,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L172,Acute Gastroenterit is (Norovirus),2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L173,Acute Diarrhea Disease,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L174,Chickenpox?,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L175,Enteric fever?,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L176,Chickungunya,2,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L177,Malaria (P.vivax & P.falciparum),2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L178,Influenza Type B,2,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L179,Suspected Cholera,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L180,Suspected Rabies Death,2,Rabies,include,1,Named disease with a documented animal route relevant to India.,Z25 p206
+L181,Malaria (P.falciparum & P.vivax),2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L182,Hand Foot and Mouth Disease (HFMD),2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L183,Acute Diarrheal Disease States have been public domain and,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L184,Epidemic Dropsy,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L185,Pyrexia of unknown origin,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L186,Zika,2,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp107-108
+L187,Malaria Fever,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L188,Visceral Leishmaniosis,2,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L189,Influenza A,2,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L190,Dengue & Scrub Typhus,2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L191,Nipah Viral Disease,2,Nipah virus disease,include,0,Named disease with a documented animal route relevant to India.,Z25 p192
+L192,Fever & URTI,2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L193,Kala azar,2,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L194,Food Poisoning States have been public domain and,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L195,Acute Gastro Entities,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L196,Acute Diarrhoea l Disease,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L197,Acute Diarrheal Disease (Shigellosis),2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L198,PUO,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L199,Scrub Typhus?,2,Scrub typhus,include,1,National zoonosis classification and rodent-associated ecology. Review indirect linkage.,"Z25 pp12,223 and OH23 p35"
+L200,Kala-Azar,2,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L201,Acute Diarrhoea Disease,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L202,Acute Respiratory Infection,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L203,Nipah,2,Nipah virus disease,include,0,Named disease with a documented animal route relevant to India.,Z25 p192
+L204,Chandipura (Viral Encephalitis),2,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L205,Diphtheria?,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L206,Typhoid?,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L207,Suspected Meningitis,2,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L208,Viral Hepatitis A & E,2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L209,Mixed Fever,2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L210,Scrub Typhus COVID-19,2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L211,"Hand, Foot and Mouth Disease",2,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L212,Malaria (P. vivax & P.falciparum),2,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L213,Crimean- Congo Haemorrh agic Fever,2,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L214,Surpected Typhoid,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L215,Kyasanur Forest Disease (KFD),1,Kyasanur Forest disease,include,0,Named disease with a documented animal route relevant to India.,Z25 pp93-96
+L216,Leptospirosis & Hepatitis A & E,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L217,Mpox (Clade- I),1,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L218,Malaria (P. vivax),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L219,Acute Gastroenter itis Measles,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L220,Suspected Rabies,1,Rabies,include,1,Named disease with a documented animal route relevant to India.,Z25 p206
+L221,Malaria (P. falciparum),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L222,Hepatitis A COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L223,Scrub Typhus & Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L224,Guillain Barre Syndrome (GBS),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L225,Suspected Food Poisoning (Mushroo m Poisoning),1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L226,Malaria (P.falciparum),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L227,Dengue & Malaria (P.vivax),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L228,Suspected HFMD,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L229,HFMD,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L230,Acute Encephalitic Syndrome (Suspected CHPV),1,Chandipura,unresolved,1,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L231,Mixed Malaria (Plasmodiu m falciparum & Plasmodiu m vivax),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L232,Neonatal Tetanus??,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L233,Measles? Acute Diarrheal Disease,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L234,Suspected Dengue & Chikungunya,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L235,Chickenpox & Mumps,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L236,Suspected Dengue & Leptospirosis,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L237,AES/ JE,1,,unresolved,0,Syndrome or JE. A single diagnosis cannot be assigned.,"Study 13 design, sec. 3"
+L238,Complicate d Malaria (Plasmodiu m falciparum),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L239,Malaria (Plasmodiu m Vivax),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L240,Suspected Typhoid Acute Diarrheal Disease Hepatitis A Hepatitis A,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L241,Trypanosomia sis,1,Trypanosomiasis,unresolved,0,Form unspecified. Review before attributing an animal cycle.,Z25 pp229-232
+L242,Influenza -B,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L243,Chandipura viral encephalitis,1,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L244,Food Poisoning (Salmonellosi s),1,Salmonellosis,unresolved,0,Label does not separate typhoidal from non-typhoidal disease.,Z25 p12
+L245,Chikungunya /Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L246,Hepatitis (E & A),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L247,Hepatitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L248,Food Poising,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L249,KFD,1,Kyasanur Forest disease,include,0,Named disease with a documented animal route relevant to India.,Z25 pp93-96
+L250,Jaundice?,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L251,Food Poisoning Vomiting,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L252,Food Poisoning (Caster Fruit),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L253,Leishmaniosis,1,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L254,West Nile Virus,1,West Nile fever,include,0,Named disease with a documented animal route relevant to India.,Z25 pp99-100
+L255,Measles? OF DISEASE,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L256,"Hand, Foot, and Mouth Disease (HFMD)",1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L257,"Uneasiness, Vomiting and Diarrhea",1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L258,Acute Diarrheal Disease / Cholera,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L259,Suspected Jaundice,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L260,West Nile & Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L261,Typhoid & Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L262,Jatropha Seeds Poisoning,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L263,Acute Viral Fever,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L264,Chikungunya & Leptospirosis Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L265,Viral Hepatits A & E,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L266,Brucellosis?,1,Brucellosis,include,1,Named disease with a documented animal route relevant to India.,Z25 p116
+L267,Leptospirosis & Scrub typhus,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L268,Anthrax?,1,Anthrax,include,1,Named disease with a documented animal route relevant to India.,Z25 p62
+L269,Hepatitis?,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L270,Leptospirosis ?,1,Leptospirosis,include,1,Named disease with a documented animal route relevant to India.,LEP15 p12
+L271,Hepatits A,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L272,Viral Hepatitis A & E/ Leptospirosis,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L273,Acute Respiratory Infection (ARI),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L274,Chickenpox COVID-19 COVID-19 COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L275,COVID19,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L276,Acute Diarrhoeal Disease COVID-19 COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L277,BHC poisoning,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L278,Kyassanur Forest Disease,1,Kyasanur Forest disease,include,0,Named disease with a documented animal route relevant to India.,Z25 pp93-96
+L279,Suspected Poisoning,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L280,Leptospirosis?,1,Leptospirosis,include,1,Named disease with a documented animal route relevant to India.,LEP15 p12
+L281,Acute Diarrheal Disease (Rota virus),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L282,Salmonellosis ?,1,Salmonellosis,unresolved,1,Label does not separate typhoidal from non-typhoidal disease.,Z25 p12
+L283,Provisional Measles,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L284,Viral Hepatitis??,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L285,Trichenellosis,1,Trichinellosis,include,0,Proposed correction of Trichenellosis. WHO describes an animal source.,TRI p1
+L286,Dengue & JE,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L287,Fever with body pain,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L288,Fever With Joint Pain,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L289,Gastroenterit is,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L290,Fever/Dengue,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L291,Typhoid (Enteric Fever),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L292,Fever with rashes,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L293,Avian Influenza,1,Avian influenza,include,0,Named disease with a documented animal route relevant to India.,Z25 pp110-111
+L294,Dog bite,1,,exposure,0,Exposure without a named zoonosis.,"Study 13 design, sec. 3"
+L295,Enteric Fever (Typhoid),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L296,Convulsions of Unknown cause,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L297,Shigella sonnei,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L298,Leptospirosis and Scrub Typhus,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L299,Suspected Epidemic Dropsy,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L300,Acute Diarrhoeal Diarrhoea,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L301,Hepatitis A (Suspected),1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L302,Acute Viral Hepatitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L303,Crimean Congo Haemorrhagi c Fever,1,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L304,"Chickenpox STATUS Hyderabad, Bhadradri",1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L305,Japanese Encephalitis OUTBREAKS OF,1,Japanese encephalitis,include,0,Named disease with a documented animal route relevant to India.,JE14 p8
+L306,Hand Foot And Mouth Disease,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L307,Indigenous Malaria,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L308,Acute Viral Encephalitis (Chandipura),1,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L309,Leptospirosis & Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L310,Gastroenteritis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L311,Hepatitis C,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L312,Measles Rubella (Provisional),1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L313,Measles Rubella,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L314,Mumps (Provisional),1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L315,Scrub Typhus Dengue Leptospirosis,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L316,Dengue Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L317,Provisional Food Poisoning States have been public domain and,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L318,Malaria/ Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L319,Dengue/Scrub Typhus,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L320,Viral Encephalitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L321,"Leptospirosis, Dengue& Scrub Typhus",1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L322,Cutaneous Anthrax?,1,Anthrax,include,1,Named disease with a documented animal route relevant to India.,Z25 p62
+L323,Dengue &Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L324,Zika Virus Disease (ZVD),1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp107-108
+L325,Food Poisoning (EIEC and Shigella),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L326,Acute Flaccid Paralysis (Epstein Bar Virus & Human Herpes Virus 7),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L327,Lymes Disease,1,Lyme disease,include,0,Proposed correction of Lymes Disease. Indian reports and animal reservoir described.,Z25 pp173-174
+L328,Viral Hepatitis B,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L329,Vomiting And Diarrhea,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L330,H1N1,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L331,H3N2,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L332,Hepatitis A?,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L333,Leptospirosis and Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L334,Dengue OF,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L335,Viral Hepatitis C,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L336,Chikungunya OF,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L337,Chikungunya? ?,1,,exclude,1,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L338,Food Poisoning (Noro Virus),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L339,Fever With Rash (Enterovirus),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L340,Influenza (H3N2),1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L341,Chemical Gas Poisoning,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L342,Suspected Acute Viral Hepatitis,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L343,Suspected Swine Flu (H1N1),1,,exclude,1,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L344,Acute Meningoence phalitis (Naegleria fowleri),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L345,Cutaneous Leishmaniosis,1,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L346,Malaria and Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L347,Dengue & Scrub typhus,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L348,Suspected Filariasis,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L349,Malaria (PV),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L350,Noro Virus,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L351,Crimean- Congo hemorrhagic fever,1,CCHF,include,0,Named disease with a documented animal route relevant to India.,CCHF25 pp3-4
+L352,AES/Japanese Encephalitis,1,,unresolved,0,Syndrome or JE. A single diagnosis cannot be assigned.,"Study 13 design, sec. 3"
+L353,Influenza H3N2,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L354,Probable Leishmaniasis,1,Leishmaniasis,unresolved,1,Indian reservoir context and form uncertain.,Z25 p157
+L355,Chickenpox & Measles,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L356,Food Poisoning (Norovirus),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L357,Acute Gastro- Enteritis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L358,Influenza A (H3N2),1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L359,Allergic Conjunctivitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L360,Zika virus,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp107-108
+L361,Leptospirosis OUTBREAKS OF,1,Leptospirosis,include,0,Named disease with a documented animal route relevant to India.,LEP15 p12
+L362,Meliodosis,1,Melioidosis,unresolved,0,Environmental infection possible. No specific animal link in label.,Z25 pp179-182
+L363,DVD,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L364,Neonatal Tetanus,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L365,Salmonellosis,1,Salmonellosis,unresolved,0,Label does not separate typhoidal from non-typhoidal disease.,Z25 p12
+L366,Hepatitis-E,1,Hepatitis E,unresolved,0,No genotype or evidence of the zoonotic form in the label.,HEV Transmission
+L367,Nipah virus,1,Nipah virus disease,include,0,Named disease with a documented animal route relevant to India.,Z25 p192
+L368,Nipah Viral Encephalitis,1,Nipah virus disease,include,0,Named disease with a documented animal route relevant to India.,Z25 p192
+L369,Animal Bite Dog Bite,1,,exposure,0,Exposure without a named zoonosis.,"Study 13 design, sec. 3"
+L370,Acute Gastritis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L371,Animal Bite- Snake Bite,1,,exposure,0,Exposure without a named zoonosis.,"Study 13 design, sec. 3"
+L372,Dengue + Leptospirosis,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L373,Bacillary Dysentery?,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L374,Cutaneous Leishmaniasis (Kala-Azar),1,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L375,Hand Foot Mouth Diseases.,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L376,Monkey pox,1,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L377,Acute diarrheal Disease,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L378,Typhoid Fever,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L379,Acute Diarrheal Disease (Klebsiella),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L380,Adenovirus,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L381,Dysentery (Shigella),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L382,Food Poisoning (Shigella Sonnie),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L383,Leptospirosis & Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L384,Hepatitis A and E,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L385,Viral Fever?,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L386,Acute Gastroentritis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L387,Provisional Chicken Pox Measles,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L388,Cutaneous anthrax,1,Anthrax,include,0,Named disease with a documented animal route relevant to India.,Z25 p62
+L389,Suspected Seasonal,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L390,Jaundice of < 4 weeks,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L391,Influenza,1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L392,Acute Hepatitis B,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L393,Suspected Acute Hepatitis,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L394,Acute Gastroenteriti,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L395,Leptospirosis & Scrub Typhus,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L396,Fever with Altered sensorium,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L397,Tetanus,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L398,Chikenpox,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L399,Acute Diarrheal Disease Typhoid,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L400,Fever of Unknown Cause,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L401,Enteric fever,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L402,Amoebic Encephalitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L403,Hand Foot Mouth Disease (HFMD),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L404,Poliomyelitis (Vaccine- Derived Polio Virus),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L405,Primary Amoebic Meningo- encephalitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L406,Acute Encephalitic Syndrome (Chandipura Virus) The States have been on public domain and,1,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L407,Choelra,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L408,ARI- Influenza Like Illness(ILI),1,,exclude,0,No specific animal-associated form established by this label.,"Z25 pp110,123"
+L409,Hepatitis A/E,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L410,Scabies,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L411,Fever & Headache,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L412,Dengue and Leptospirosis,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L413,Fever with Arthralgia,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L414,Leptospirosis and suspected Typhoid,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L415,Dengue And Chikungunya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L416,Herpes Simplex Encephalitis,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L417,Japanese Encephalitis ?,1,Japanese encephalitis,include,1,Named disease with a documented animal route relevant to India.,JE14 p8
+L418,Chikunguniya,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L419,Suspected Acute Flaccid Paralysis,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L420,Hepatitis B&C,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L421,Leishmaniasis,1,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L422,HMPV,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L423,Food Borne Illness Acute Diarrheal Disease,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L424,Acute Diarrheal Disorder,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L425,Kalazar,1,Leishmaniasis,unresolved,0,Indian reservoir context and form uncertain.,Z25 p157
+L426,Salmonella gastroenteritis,1,Salmonellosis,unresolved,0,Label does not separate typhoidal from non-typhoidal disease.,Z25 p12
+L427,Acute Diarrheal,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L428,Acute Hepatitis E,1,Hepatitis E,unresolved,0,No genotype or evidence of the zoonotic form in the label.,HEV Transmission
+L429,Hepatitis A States have been public domain and,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L430,Measles The States have been on public domain and,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L431,Chikunguny a & Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L432,Malaria (Plasmodium falciparum),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L433,Malaria (P.falciparu m & P.vivax),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L434,Un Differentiate d Fever,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L435,Suspected Food Poisoning (Salmonella),1,Salmonellosis,unresolved,1,Label does not separate typhoidal from non-typhoidal disease.,Z25 p12
+L436,Malaria Acute Diarrheal Disease,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L437,Malaria (P.falciparum & P. vivax) & Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L438,Malaria (P.falciparum ),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L439,Chikecke npox,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L440,Typhoid & Hepatitis E,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L441,Suspected Food poisoning,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L442,Chickenpox Suspected Food Poisoning,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L443,Suspected Chicken pox,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L444,Chikunugya,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L445,Provisional Chickenpox Under Surveillance,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L446,Measles Suspected,1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L447,Acute diarrheal diseases,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L448,Typhoid? Acute Diarrhoeal Disease,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L449,Chandipur a Virus,1,Chandipura,unresolved,0,Vector evidence alone. Vertebrate source unresolved.,Z25 pp70-74
+L450,Acute Diarrhoeal Disease OF,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L451,Acute Diarrhoeal Disease ( Klebsiella),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L452,Chickenpox & Rubella,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L453,Malaria (P. falciparum & P. vivax),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L454,Measles COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L455,Food Borne illness,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L456,Chickenpo x COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L457,Mpox (Clade l),1,Mpox,include,0,Recognised animal route. Human spread also possible. No route inferred for an ID.,Z25 p187
+L458,Suspected Food Poisoning (Klebsiella),1,,exclude,1,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L459,Hepatitis E COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L460,Measles and Chicken Pox,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L461,Fever with Cough,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L462,Typhoid + Scrub Typhus + Dengue,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L463,Malaria (Mixed),1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L464,Chikungun ya,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp75-76
+L465,Dengue have been reporting the domain and can be,1,,exclude,0,Vector transmission alone does not establish an Indian animal cycle.,Z25 pp83-84
+L466,Suspected Typhoid Hepatitis A,1,,mixed,1,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L467,Acute Diarrhoeal Disease Acute Diarrhoeal Disease,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L468,Acute,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L469,Scrub Typhus and Leptospirosis,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L470,Fever COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L471,Dengue Malaria Food Poisoning,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L472,Acute Diarrhoeal Disease COVID-19,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L473,Malaria (P. vivax & P.falciparu m),1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L474,Acute Diarrhoeal,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L475,Crimean- Congo,1,CCHF fragment,unresolved,0,Truncated disease label.,CCHF25 p1
+L476,Acute Diarrhoeal Disease States have been on public domain and,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
+L477,Chickenpo x & Rubella,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L478,Japanese Encephalit is,1,Japanese encephalitis,include,0,Named disease with a documented animal route relevant to India.,JE14 p8
+L479,Dengue & Chikungu nya,1,,mixed,0,Multiple or compound labels. No single assignment.,"Study 13 design, sec. 3"
+L480,Amoebic Encephalit is,1,,exclude,0,No single named zoonosis established by the label screen.,"Study 13 design, sec. 3"
