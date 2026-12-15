@@ -26,7 +26,9 @@ def test_saved_review():
             assert all(w.cell(i,w.max_column).value is None for i in range(6,w.max_row+1))
     review=b['Review']
     assert len(review.data_validations.dataValidation)>0
-    assert all(review.cell(i,j).value is None for i in range(6,14) for j in (6,7))
+    blank=openpyxl.load_workbook(ROOT/'data_local/review-export.xlsx')['Review']
+    assert all(blank.cell(i,j).value is None for i in range(6,14) for j in (6,7))
+    assert all(review.cell(i,6).value=='y' and review.cell(i,7).value is None for i in range(6,14))
     assert all(c.data_type!='e' for w in b for row in w for c in row)
 
 

@@ -1,6 +1,12 @@
 # Study 13. Author hold 1
 
-15 December 2026. Proposals for Siddalingaiah H S. No real-note coding or registration.
+**Accepted without amendments on 15 December 2026 by Siddalingaiah H S.** R1 through R8 each contain
+a lower-case y in the saved workbook. The author confirmed that all were agreed. There were no row exceptions
+or changes to the proposed values. The original blank workbook was saved over in place. The original export
+survives separately and was used for a cell-by-cell comparison of all six tabs. The unchanged return is also
+preserved as `data_local/hold1_return.xlsx`. See `data/approval_manifest.json` for the separate hashes.
+The following is the original review brief. Approval covers classification and scoring only. No publication
+authority or coding-check decision follows from this return.
 
 Use **Review** in `data_local/hold1.xlsx`. The batch decision is item **R8**, cell **F13**.
 Accept the batch if the proposals stand. To change a rule, mark the relevant R item and give the correction

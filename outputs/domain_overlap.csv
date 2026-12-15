@@ -1,0 +1,11 @@
+domain_1,domain_2,routine_both,potential_both
+notification,participation,448,448
+notification,enquiry,59,214
+notification,control,0,152
+notification,joint follow-up,386,386
+participation,enquiry,114,269
+participation,control,0,275
+participation,joint follow-up,386,386
+enquiry,control,0,0
+enquiry,joint follow-up,59,164
+control,joint follow-up,0,152

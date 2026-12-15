@@ -1,0 +1,375 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "notification",
+    "participation",
+    "enquiry",
+    "control",
+    "joint follow-up",
+    "human",
+    "animal_death",
+    "bite_event",
+    "signal"
+  ],
+  "properties": {
+    "notification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "participation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "enquiry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "control": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "joint follow-up": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "human": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "done",
+            "planned",
+            "not_done",
+            "silent",
+            "unclear",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "animal_death": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "present",
+            "absent",
+            "unknown",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "bite_event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "present",
+            "absent",
+            "unknown",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "signal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "start",
+        "end",
+        "reason"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "before",
+            "timing_unknown",
+            "denied",
+            "response",
+            "unclear",
+            "silent",
+            "missing"
+          ]
+        },
+        "start": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "end": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}
