@@ -48,16 +48,24 @@ if __name__ == "__main__":
     for model in results["models"]:
         attempt = model["attempts"][-1]
         s = attempt["summary"]
-        diagnostic_rows.append({"model": model["model"], "prior_scale": model["prior_scale"],
-                                "seed": s["seed"], "max_rhat": s["max_rhat"],
-                                "min_bulk_ess": s["min_bulk"], "min_tail_ess": s["min_tail"],
-                                "divergences": s["divergences"], "diagnostics_pass": s["pass"],
-                                "observed_domain_totals": json.dumps(s["observed"]["domain"]),
-                                "posterior_predictive_domain_interval": json.dumps(s["posterior"]["domain"]),
-                                "observed_all_zero_reports": json.dumps(s["observed"]["all_zero"]),
-                                "posterior_predictive_all_zero_interval": json.dumps(s["posterior"]["all_zero"]),
-                                "observed_score_counts": json.dumps(s["observed"]["scores"]),
-                                "posterior_predictive_score_interval": json.dumps(s["posterior"]["scores"])})
+        row = {"model": model["model"], "prior_scale": model["prior_scale"],
+               "seed": s["seed"], "max_rhat": s["max_rhat"],
+               "min_bulk_ess": s["min_bulk"], "min_tail_ess": s["min_tail"],
+               "divergences": s["divergences"], "diagnostics_pass": s["pass"],
+               "observed_all_zero_reports": s["observed"]["all_zero"][1],
+               "ppc_all_zero_low": s["posterior"]["all_zero"][0],
+               "ppc_all_zero_median": s["posterior"]["all_zero"][1],
+               "ppc_all_zero_high": s["posterior"]["all_zero"][2]}
+        for j, domain in enumerate(["enquiry", "notification", "participation"]):
+            row[f"observed_{domain}"] = s["observed"]["domain"][1][j]
+            row[f"ppc_{domain}_low"] = s["posterior"]["domain"][0][j]
+            row[f"ppc_{domain}_median"] = s["posterior"]["domain"][1][j]
+            row[f"ppc_{domain}_high"] = s["posterior"]["domain"][2][j]
+        for score, observed, bounds in zip(range(4), s["observed"]["scores"],
+                                           s["posterior"]["scores"]):
+            row[f"observed_score_{score}"] = observed
+            row[f"ppc_score_{score}_median"] = bounds
+        diagnostic_rows.append(row)
     pd.DataFrame(diagnostic_rows).to_csv(TABLES / "table8_model_diagnostics.csv", index=False)
 
     residual = json.loads((OUT / "irt_residual_checks.json").read_text())
