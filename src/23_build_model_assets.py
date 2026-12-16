@@ -56,7 +56,7 @@ if __name__ == "__main__":
                "ppc_all_zero_low": s["posterior"]["all_zero"][0],
                "ppc_all_zero_median": s["posterior"]["all_zero"][1],
                "ppc_all_zero_high": s["posterior"]["all_zero"][2]}
-        for j, domain in enumerate(["enquiry", "notification", "participation"]):
+        for j, domain in enumerate(model["domains"]):
             row[f"observed_{domain}"] = s["observed"]["domain"][1][j]
             row[f"ppc_{domain}_low"] = s["posterior"]["domain"][0][j]
             row[f"ppc_{domain}_median"] = s["posterior"]["domain"][1][j]
@@ -64,7 +64,7 @@ if __name__ == "__main__":
         for score, observed, bounds in zip(range(4), s["observed"]["scores"],
                                            s["posterior"]["scores"]):
             row[f"observed_score_{score}"] = observed
-            row[f"ppc_score_{score}_median"] = bounds
+            row[f"ppc_score_{score}_mean"] = bounds
         diagnostic_rows.append(row)
     pd.DataFrame(diagnostic_rows).to_csv(TABLES / "table8_model_diagnostics.csv", index=False)
 

@@ -30,6 +30,8 @@ if __name__ == "__main__":
     if len(statuses) != len(text) or statuses.id.duplicated().any():
         raise ValueError("Reader status frame does not match the readable report frame")
     status_map = statuses.set_index("id").agreement.to_dict()
+    differences = statuses.set_index("id").disagreement_fields.to_dict()
+    rules = pd.read_csv(local / "rule_first_reports.csv", keep_default_na=False).set_index(["id", "domain"])
     rows = []
     sources = Counter()
     for r in text.itertuples(index=False):
@@ -41,7 +43,16 @@ if __name__ == "__main__":
             fields = result.get("fields") if result.get("success") is True else None
             source = "fresh_blind_read" if fields else "failed_adjudication_missing"
         sources[source] += 1
+        third, third_source = fields, source
         for domain in VALUES:
+            # Match the frozen zoor.coder.reconcile field-wise decision.
+            diff = differences[r.id].split("|")
+            if domain not in diff and not {"failed_read", "invalid_read"}.intersection(diff):
+                fields, source = initial[r.id], "initial_exact_agreement"
+                if fields[domain]["value"] != rules.at[(r.id, domain), "value"]:
+                    raise ValueError("Reader agreement ledger mismatch")
+            else:
+                fields, source = third, third_source
             if fields is None or domain not in fields:
                 rows.append({"id": r.id, "domain": domain, "value": "missing", "start": None,
                              "end": None, "reason": "Unresolved after registered adjudication read",

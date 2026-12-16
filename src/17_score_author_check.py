@@ -91,6 +91,9 @@ if __name__ == "__main__":
             row = json.loads(line)
             initial[row["id"]] = row["fields"]
     pre = pd.read_csv(LOCAL / "precheck_adjudicated.csv", keep_default_na=False)
+    status = pd.read_csv(LOCAL / "reader_agreement.csv", keep_default_na=False)
+    for ident in status.loc[status.disagreement_fields.isin(["invalid_read","failed_read"]), "id"]:
+        initial.pop(ident, None)
     pre_map = {(r.id, r.domain): r.value for r in pre.itertuples(index=False)}
 
     samples = []
@@ -146,6 +149,9 @@ if __name__ == "__main__":
     corrected["source_after_author_check"] = [
         "author_check" if (r.id, r.domain) in author_idx else "precheck_adjudicated"
         for r in corrected.itertuples(index=False)]
+    checked = corrected.source_after_author_check.eq("author_check")
+    corrected.loc[checked, ["start", "end"]] = None
+    corrected.loc[checked, "reason"] = "Locked author reading (no span collected)"
 
     pd.DataFrame(reports).to_csv(LOCAL / "hold2_reliability.csv", index=False)
     pd.DataFrame(confusion).to_csv(LOCAL / "hold2_confusion.csv", index=False)

@@ -113,6 +113,14 @@ if __name__ == "__main__":
                                  "domains": component, "prior_scale": 2.0, "attempts": attempts}))
         seed += 1
     attempts, samples = run_with_retry(multilevel, f, seed, 2.0)
+    if attempts[-1]["summary"]["pass"]:
+        for domain, g in f.reset_index(drop=True).groupby("domain"):
+            draws = expit(np.asarray(samples["logits"])[:, g.index]).mean(axis=1)
+            domain_estimates.append({"model":"multilevel", "prior_scale":2.0, "domain":domain,
+                "standardized_probability":scalar_summary(draws), "n_cells":len(g),
+                "n_reports":g.id.nunique()})
+    (OUT / "prior_sensitivity_diagnostics.json").write_text(
+        json.dumps(py(attempts[-1]["summary"]), indent=2), encoding="utf8")
     model_results.append(py({"model": "multilevel", "prior_scale": 2.0,
                              "domains": sorted(f.domain.unique()), "attempts": attempts}))
 

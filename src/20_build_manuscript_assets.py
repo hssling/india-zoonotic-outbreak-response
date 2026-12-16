@@ -64,7 +64,7 @@ if __name__ == "__main__":
     study12_ids = secondary_keys(pd.Series(all_diseases))
     mapping = pd.DataFrame({"disease": all_diseases, "disease_id": study12_ids})
     listing = mapping.merge(crosswalk, on="disease_id", how="left", validate="one_to_one")
-    if listing.disease_id.isna().any() or listing.disease_id.isin(crosswalk.disease_id).sum() != len(mapping):
+    if not listing.in_scope.eq("yes").all() or listing.disease_id.isna().any() or listing.disease_id.isin(crosswalk.disease_id).sum() != len(mapping):
         raise ValueError("Study 12 listing crosswalk did not match all Study 13 diseases")
     listing = listing.merge(disease_summary, on="disease", validate="one_to_one")
     listing["human_listed"] = listing[["on_idsp_p", "on_idsp_l"]].eq("yes").any(axis=1)

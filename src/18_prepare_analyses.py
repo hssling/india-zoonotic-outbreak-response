@@ -8,6 +8,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from zoor.imports import ROOT, S, lock, LOCAL
 from zoor.analysis import score, coverage, sensitivities, model_cells, coassessment
+from zoor.coder import code, redact
 
 LOCAL_OUT = ROOT / "data_local"
 DOMAINS = ["notification", "participation", "enquiry", "control", "joint follow-up"]
@@ -106,14 +107,30 @@ if __name__ == "__main__":
     eligible_ids = set(first.id)
     diseases = first.set_index("id").canonical.to_dict()
     appearances = appearances[appearances.id.isin(eligible_ids)].copy()
-    # Later AI outputs are already joined to their registered note key.
+    # Check the later disease independently. Only agreed later labels can add evidence.
+    dictionary = pd.read_csv(ROOT / "data/disease_dictionary.csv", keep_default_na=False).set_index("name").canonical
+    parts = []
+    for filename in ("notes_dev.parquet", "notes_study.parquet"):
+        path = S / "data_local" / filename
+        lock(path.read_bytes(), LOCAL[filename])
+        parts.append(pd.read_parquet(path, columns=["note"]))
+    notes = pd.concat(parts, ignore_index=True)
     later_rows = []
     for line in (LOCAL_OUT / "claude_later_appearances.jsonl").read_text(encoding="utf8").splitlines():
         if not line:
             continue
         item = json.loads(line)
         if item.get("success") is True:
+            a = appearances[(appearances.id==item["id"]) & (appearances.report_year==item["year"]) &
+                            (appearances.report_week==item["week"]) & (appearances.section==item["section"])]
+            if len(a)!=1:
+                raise ValueError("Non-unique appearance")
+            if dictionary[a.iloc[0].disease]!=diseases[item["id"]]:
+                continue
+            rules = code(redact(notes.iloc[int(a.iloc[0].source_row)-1].note))
             for domain in DOMAINS:
+                if rules[domain]["value"] != item["fields"][domain]["value"]:
+                    continue
                 later_rows.append({"id": item["id"], "disease": diseases[item["id"]],
                                    "domain": domain, "value": item["fields"][domain]["value"]})
     later = pd.DataFrame(later_rows, columns=["id", "disease", "domain", "value"])

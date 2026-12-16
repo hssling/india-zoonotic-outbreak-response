@@ -35,6 +35,8 @@ if __name__ == "__main__":
     f = f[f.domain.isin(components[0])].copy().reset_index(drop=True)
     summary, samples = fit(irt, f, seed=13100, scale=1.0)
     if summary.get("pass") is not True:
+        summary, samples = fit(irt, f, seed=13100, scale=1.0, warmup=1800, draws=3000, target=.98)
+    if summary.get("pass") is not True:
         raise ValueError("Base item-response fit no longer passes diagnostics")
     logits = np.asarray(samples["logits"])
     if logits.ndim != 2 or logits.shape[1] != len(f):
